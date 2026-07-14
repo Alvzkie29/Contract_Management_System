@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+
+# React / Node
+**/node_modules/
+**/dist/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+
+# Configuration with secrets
+LexCore.API/appsettings.json
+LexCore.API/appsettings.Development.json
+LexCore.API/appsettings.Production.json
+
+# Logs
+*.log
